@@ -29,7 +29,7 @@
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyAZnwtRVuh2508zzBV9fk_iHrAbAp_RLLY"
+          "current_key": "YOUR_FIREBASE_API_KEY"
         }
       ],
       "services": {
@@ -73,7 +73,7 @@
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyAZnwtRVuh2508zzBV9fk_iHrAbAp_RLLY"
+          "current_key": "YOUR_FIREBASE_API_KEY"
         }
       ],
       "services": {
