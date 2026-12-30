@@ -5,7 +5,7 @@ Future initFirebase() async {
   if (kIsWeb) {
     await Firebase.initializeApp(
         options: FirebaseOptions(
-            apiKey: "AIzaSyDmLa-diPrSP03_ddf-NgzTHbpE2b3cR4k",
+            apiKey: const String.fromEnvironment('FIREBASE_WEB_API_KEY'),
             authDomain: "get-that-bread-asju8m.firebaseapp.com",
             projectId: "get-that-bread-asju8m",
             storageBucket: "get-that-bread-asju8m.firebasestorage.app",
